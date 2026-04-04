@@ -45,4 +45,4 @@ The dashboard tracks and summarizes key business metrics, including:
 
 # Dashboad View
 
-! [Fresh Dashboard] (Fresh Market.jpg)
+! [Fresh Dashboard] (Fresh%20Market.jpg)
