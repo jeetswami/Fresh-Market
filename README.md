@@ -41,3 +41,8 @@ The dashboard tracks and summarizes key business metrics, including:
 4) Medium-sized stores located in Tier 3 regions deliver the best profitability.
 
 5) Supermarkets lead in overall revenue, while smaller grocery stores excel in product visibility and customer engagement.
+
+
+# Dashboad View
+
+! [Fresh Dashboard] (Fresh Market.jpg)
